@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NebengKampus</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="mobile-container">
+
+        <!-- ================= HEADER ================= -->
+
+        <header class="header">
+
+            <h1>🚗 NebengKampus</h1>
+
+            <p>Halo, Mahasiswa Teknik! Mau ke mana hari ini?</p>
+
+        </header>
+
+        <!-- ================= FORM ================= -->
+
+        <section class="order-card">
+
+            <div class="input-group">
+
+                <label>TITIK JEMPUT</label>
+
+                <input
+                    type="text"
+                    id="pickup"
+                    placeholder="Masukkan titik jemput"
+                    value="Kosan Manyar, Surabaya">
+
+            </div>
+
+            <div class="input-group">
+
+                <label>TUJUAN</label>
+
+                <input
+                    type="text"
+                    id="destination"
+                    placeholder="Cari Gedung, Fakultas, atau Kampus">
+
+            </div>
+
+        </section>
+
+        <!-- ================= MAP ================= -->
+
+        <section class="map-area">
+
+            <h3>🗺️ Peta Kampus</h3>
+
+            <p>Area Google Maps akan muncul di sini.</p>
+
+        </section>
+
+        <!-- ================= SERVICE ================= -->
+
+        <section class="services">
+
+            <div class="service-item active">
+
+                <span>🏍 Nebeng Motor</span>
+
+                <small>Rp5.000</small>
+
+            </div>
+
+            <div class="service-item">
+
+                <span>🪖 Bawa Helm</span>
+
+                <small>Rp4.000</small>
+
+            </div>
+
+        </section>
+
+        <!-- ================= ESTIMASI ================= -->
+
+        <section class="order-card">
+
+            <div style="display:flex;justify-content:space-between;margin-bottom:8px;">
+                <span>📍 Estimasi Jarak</span>
+                <strong>2.3 km</strong>
+            </div>
+
+            <div style="display:flex;justify-content:space-between;margin-bottom:8px;">
+                <span>⏱ Estimasi Waktu</span>
+                <strong>6 Menit</strong>
+            </div>
+
+            <div style="display:flex;justify-content:space-between;">
+                <span>💰 Tarif</span>
+                <strong style="color:#2D5AF0;">Rp5.000</strong>
+            </div>
+
+        </section>
+
+        <!-- ================= BUTTON ================= -->
+
+        <button class="btn-order">
+
+            Cari Teman Nebeng
+
+        </button>
+
+        <!-- ================= DRIVER CARD ================= -->
+
+        <section class="order-card">
+
+            <h3 style="margin-bottom:15px;">Mahasiswa yang Sedang Searah</h3>
+
+            <div style="display:flex;align-items:center;justify-content:space-between;">
+
+                <div>
+
+                    <strong>👨 Boas</strong>
+
+                    <p style="font-size:12px;color:gray;margin-top:5px;">
+
+                        ⭐ 4.9 • Honda Beat
+
+                    </p>
+
+                </div>
+
+                <div style="text-align:right;">
+
+                    <strong style="color:#2D5AF0;">
+
+                        2 Menit
+
+                    </strong>
+
+                    <p style="font-size:12px;color:gray;">
+
+                        Rp5.000
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= PROMO ================= -->
+
+        <section class="order-card">
+
+            <h3>🎉 Promo Hari Ini</h3>
+
+            <p style="font-size:13px;color:#666;margin-top:10px;">
+
+                Gunakan kode
+
+                <strong>NEBENG10</strong>
+
+                untuk potongan Rp2.000.
+
+            </p>
+
+        </section>
+
+        <!-- ================= NAVIGATION ================= -->
+
+        <nav class="bottom-nav">
+
+            <div class="nav-item active">
+
+                🏠
+
+                <span>Beranda</span>
+
+            </div>
+
+            <div class="nav-item">
+
+                📚
+
+                <span>Jadwal</span>
+
+            </div>
+
+            <div class="nav-item">
+
+                💰
+
+                <span>Pendapatan</span>
+
+            </div>
+
+            <div class="nav-item">
+
+                👤
+
+                <span>Profil</span>
+
+            </div>
+
+        </nav>
+
+    </div>
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
